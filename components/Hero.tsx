@@ -32,7 +32,7 @@ const Hero = () => {
             <div className="flex flex-col justify-center z-20">
               <div className="mb-10">
                 <h1 className="text-6xl md:text-7xl lg:text-8xl font-black leading-none text-black dark:text-white tracking-tighter">
-                  MERN
+                  FULL
                 </h1>
                 <h1 className="text-6xl md:text-7xl lg:text-8xl font-black leading-none text-black dark:text-white tracking-tighter">
                   STACK
