@@ -49,7 +49,7 @@ const Hero = () => {
               <p className="text-base md:text-lg text-gray-700 dark:text-gray-300 mb-8 max-w-lg">
                 I&apos;m Shahadat, crafting modern, scalable web applications with
                 cutting-edge technologies. Passionate about transforming ideas
-                into seamless user experiences.
+                into seamless user experiences.n
               </p>
 
               <div className="flex flex-wrap gap-3 mb-10">
@@ -68,7 +68,7 @@ const Hero = () => {
               {/* ✅ Resume Auto Download Button */}
               <a
                 href="/Resume.pdf"
-                download="Sheakh_Reaz_Resume.pdf"
+                download="/Resume.pdf"
                 className="w-fit"
               >
                 <MagicButton
