@@ -72,11 +72,11 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "Travel Ease",
+    title: "Home Service",
     des: "A web-based Garments Order & Production Tracker System designed for small and medium-sized garment factories. The platform helps manage orders, production workflow, and inventory, ensuring timely delivery.",
-    img: "/p1.png",
+    img: "/Screenshot_2.png",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "https://traveleasavehicle.netlify.app/",
+    link: "https://fixitnow-home-service.vercel.app/",
   },
   {
     id: 2,
